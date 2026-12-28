@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.flatlerindia-rgb/flatler",
+  "title": "Flatler",
+  "description": "Search flats, flatmates, shared flats, student housing and roommates easily via MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://app.flatler.com/mcp",
+  "repository": {
+    "url": "https://github.com/flatlerindia-rgb/flatler-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.flatler.com/api/mcp"
+    }
+  ]
+}
